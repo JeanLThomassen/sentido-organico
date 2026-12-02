@@ -100,16 +100,6 @@ export function initBookingForm(root, calendarModule) {
                 showError('El correo no tiene un formato válido (ej: nombre@correo.com).', emailInput);
                 return false;
             }
-
-            const phone = phoneInput.value.trim();
-            if (!phone) {
-                showError('Completá tu teléfono para continuar.', phoneInput);
-                return false;
-            }
-            if (!PHONE_REGEX.test(phone.replace(/[\s\-()]/g, ''))) {
-                showError('El teléfono debe contener entre 8 y 15 números.', phoneInput);
-                return false;
-            }
         }
         if (index === 1) {
             if (!serviceSelect.value) {
